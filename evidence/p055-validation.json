@@ -1,0 +1,46 @@
+{
+  "binary_sha256": "4267b1b69925d072d162a9c6cb7807f9d1f10e78504955855311de9b759c7d03",
+  "compatibility_candidate_blob_sha": "d540dec0ed72fe27c3ad25372efb6163a95a9503",
+  "compatibility_change": "CUDA 13 / CCCL 3 documented counting iterator replacement only; source blob preserved",
+  "gpu": "Tesla T4, 7.5, 580.178.04, 15360 MiB\nTesla T4, 7.5, 580.178.04, 15360 MiB",
+  "harness_sha256": "a2cd75390ad288358c1625a5bef72f0cc731f5a10966fb44731b7307a4a82140",
+  "link_mode": "actual Raylib; system runtime sonames",
+  "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0",
+  "passed": true,
+  "patch_blob_sha": {
+    "config/pufferfly.ini": "299178c8fee7c9e9944995f36469d96d8c5e7ad6",
+    "pufferfly.cu": "6ab45c8e8203e67a9533c083cead0a114089567b"
+  },
+  "pin": "6ffa5b10dbbbe4d1e8288367c7d9d3acd3bad4a2",
+  "raylib_archive_sha256": "3d95ef03d5b38dfa55c0a16ca122d382134b078f0e5b270b52fe7eae0549c000",
+  "runtime_graphics_libraries": {
+    "GL": "libGL.so.1",
+    "X11": "libX11.so.6"
+  },
+  "schema": "p055-synthetic-v1",
+  "scope": "synthetic native CUDA hooks; no biological graph, datasets, weights or training",
+  "stage": "complete",
+  "test_output": "PASS independent scalar parity worlds=68 active_motor_spikes=1551 max_abs_error=0.000114440918 batch1_vs8_and_action_replay=PASS\n",
+  "trainer": {
+    "binary_sha256": "1285d2660e4d665aa6e2b69263b0ac5eba235c6a29acae8bfacc362e90a823bc",
+    "link_libraries": [
+      "-lnccl",
+      "-l:libnvidia-ml.so.580.178.04",
+      "-lcublas",
+      "-lcusolver",
+      "-lcurand",
+      "-lcudart"
+    ],
+    "nvml_runtime_link_path": "/usr/local/nvidia/lib64/libnvidia-ml.so.580.178.04",
+    "passed": true,
+    "public_blob_sha": {
+      "config/default.ini": "4e0ccf61a2a1ef14bf259175bd46fad6e3cfcd18",
+      "src/algo.cu": "13b2d974635ee3e9908966af8816531b255b2cc0",
+      "src/ocean.cu": "ec33deec85ab2c4b4a3c850d538453a0467c7c34",
+      "src/protein.cu": "a9e8ca47fc2d0b67afc0ce22db083feb8d10949b",
+      "src/pufferl.cu": "b6064dfd1282e9bbcf640d47edf842952bd0ca7b"
+    },
+    "stage": "complete",
+    "usage": "usage: ./pufferfly-trainer train|eval|match|sweep [latest|MODEL.bin] [--headless] [--section.key=value ...]"
+  }
+}
